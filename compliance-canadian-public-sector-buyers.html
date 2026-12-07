@@ -53,12 +53,9 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Montserrat:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231c2b4a'/%3E%3Ctext x='32' y='29' text-anchor='middle' font-family='Georgia,serif' font-size='24' fill='%23fff'%3E19%3C/text%3E%3Crect x='14' y='33' width='36' height='2' fill='%233f7d6e'/%3E%3Ctext x='32' y='56' text-anchor='middle' font-family='Georgia,serif' font-size='24' fill='%23fff'%3E15%3C/text%3E%3C/svg%3E">
 <style>
-  /* ==== SITE NAV — PLACEHOLDER ====
-     Built to approximate 1915group.com's existing header (About / Process /
-     Industry Insights / Book a Call). Replace with your real header markup
-     once repo access is available, so this matches exactly. */
   .site-nav{
     background:transparent;
   }
@@ -67,17 +64,17 @@
     display:flex;align-items:center;justify-content:space-between;
   }
   nav.links{display:flex;gap:28px;}
-  nav.links a{color:var(--navy);text-decoration:none;font-size:14px;font-weight:600;font-family:'Montserrat',sans-serif;transition:color 0.2s ease;}
+  nav.links a{color:var(--navy);text-decoration:none;font-size:14px;font-weight:600;font-family:'Source Sans 3',sans-serif;transition:color 0.2s ease;}
   nav.links a:hover{color:var(--green);}
   .nav-cta{
-    background:var(--navy);color:#fff;font-family:'Montserrat',sans-serif;font-weight:600;
+    background:var(--navy);color:#fff;font-family:'Source Sans 3',sans-serif;font-weight:600;
     font-size:14px;padding:10px 20px;border-radius:6px;text-decoration:none;
     transition:background 0.2s ease, transform 0.2s ease;
   }
   .nav-cta:hover{background:var(--navy-deep);transform:translateY(-1px);}
   .breadcrumb{
     max-width:800px;margin:0 auto;padding:18px 28px 0;
-    font-family:'Montserrat',sans-serif;font-size:13px;color:var(--gray);
+    font-family:'Source Sans 3',sans-serif;font-size:13px;color:var(--gray);
   }
   .breadcrumb a{color:var(--gray);text-decoration:none;}
   .breadcrumb a:hover{color:var(--green);}
@@ -87,7 +84,7 @@
     --blue-mid:#3a5a8c;
     --teal:#8fc6ba;
     --navy-deep:#131e35;
-    --cream:#f2efe9;
+    --cream:#f1efe9;
     --text:#33342e;
     --gray:#5b5c54;
     --rule:rgba(28,43,74,0.12);
@@ -97,8 +94,8 @@
     margin:0;
     background:#FFFFFF;
     color:var(--text);
-    font-family:'Montserrat',sans-serif;
-    font-size:16px;
+    font-family:'Source Sans 3',sans-serif;
+    font-size:17.5px;
     line-height:1.7;
   }
   .page{max-width:800px;margin:0 auto;padding:52px 28px 80px;}
@@ -112,7 +109,7 @@
   }
   .masthead img{height:34px;width:auto;display:block;}
   .masthead span{
-    font-family:'Fraunces',serif;
+    font-family:'Libre Caslon Text',serif;
     font-weight:600;
     font-size:15px;
     color:var(--navy);
@@ -125,7 +122,7 @@
   }
 
   h1{
-    font-family:'Fraunces',serif;
+    font-family:'Libre Caslon Text',serif;
     font-weight:600;
     font-size:34px;
     line-height:1.22;
@@ -148,7 +145,7 @@
   }
   .body p{margin:0 0 22px;}
   .body h2{
-    font-family:'Fraunces',serif;
+    font-family:'Libre Caslon Text',serif;
     font-weight:600;
     font-size:21px;
     color:var(--navy);
@@ -171,8 +168,8 @@
   }
   .note .num{
     display:block;
-    font-family:'Fraunces',serif;
-    font-weight:600;
+    font-family:'Libre Caslon Display',serif;
+    font-weight:400;
     font-size:19px;
     color:var(--green);
     margin-bottom:2px;
@@ -193,7 +190,7 @@
     border-bottom:1px solid var(--rule);
   }
   table.tiers th{
-    font-family:'Montserrat',sans-serif;
+    font-family:'Source Sans 3',sans-serif;
     font-weight:600;
     color:var(--navy);
     font-size:12.5px;
@@ -207,7 +204,7 @@
   }
   .close p{margin:0 0 10px;max-width:520px;}
   .close .cta-line{
-    font-family:'Fraunces',serif;
+    font-family:'Libre Caslon Text',serif;
     font-style:italic;
     font-size:18px;
     color:var(--navy);
@@ -240,19 +237,26 @@
   @media (min-width:641px){
     .inline-note{display:none;}
   }
+
+  .hallmark{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy);}
+  .hm-mark{width:44px;height:44px;flex:0 0 auto;background:var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:'Libre Caslon Display',serif;color:#fff;line-height:1;font-size:17px;}
+  .hm-mark i{display:block;width:22px;height:1px;background:#8fc0b3;}
+  .hm-text{display:flex;flex-direction:column;line-height:1.1;}
+  .hm-name{font-family:'Libre Caslon Text',serif;font-weight:700;font-size:1.1rem;color:var(--navy);}
+  .hm-sub{font-family:'Source Sans 3',sans-serif;font-weight:600;font-size:0.56rem;letter-spacing:0.2em;text-transform:uppercase;color:#55585c;margin-top:4px;}
+  @media (max-width:700px){nav.links{display:none;}}
 </style>
 </head>
 <body>
 
 <header class="site-nav">
   <div class="nav-inner">
-    <a class="brand" href="/#top">
-      <img src="assets/logo.jpg" alt="1915 Group" width="150" height="88" style="height:44px;width:auto;">
-    </a>
+    <a class="hallmark" href="/#top" aria-label="1915 Group home"><span class="hm-mark" aria-hidden="true">19<i></i>15</span><span class="hm-text"><span class="hm-name">1915 Group</span><span class="hm-sub">Independent Advisory</span></span></a>
     <nav class="links">
       <a href="/#about">About</a>
+      <a href="/#engage">How We Engage</a>
       <a href="/#process">Process</a>
-      <a href="/#insights">Industry Insights</a>
+      <a href="/#insights">Insights</a>
     </nav>
     <a class="nav-cta" href="mailto:sean@1915group.com">Book a call</a>
   </div>
@@ -291,10 +295,10 @@
       <p>There's also a useful comparison south of the border. The <a class="inline-link" href="https://www.congress.gov/crs_external_products/R/PDF/R46748/R46748.1.pdf" target="_blank" rel="noopener">US Buy American Act</a> has been in place for over 90 years, with decades of training and reporting infrastructure behind it. A federal review still found that self-reported compliance data likely understated the real number of foreign-sourced purchases, due to inconsistent reporting alone. Ontario's program is a few months old. It's reasonable to expect the actual gap here is larger than anyone's current paperwork would suggest.</p>
 
       <h2><span class="num">3.</span>Why contractors should care too</h2>
-      <p>Bill 72 targets the building owner, not the contractor cleaning it. But because public entities rarely purchase supplies directly, the obligation is expected to flow down through the service contract itself, placing the practical burden of compliance on the contractor supplying its own consumables. A Building Service Contractor working inside a government facility is functionally in the same position as the entity it serves, whether or not its own contract mentions Bill 72 by name. Canada spends approximately <a class="inline-link" href="https://www.procuredata.ca/blog/federal-procurement-services.html?utm_source=copilot.com" target="_blank" rel="noopener">47% of the $516B annual budget on services ($241B)</a>; if you consider the cleaning budgets attached to these and the small percentage of supplies that are used, the "pennies on the dollar" are easy to slip through.</p>
+      <p>Bill 72 targets the building owner, not the contractor cleaning it. But because public entities rarely purchase supplies directly, the obligation is expected to flow down through the service contract itself, placing the practical burden of compliance on the contractor supplying its own consumables. A Building Service Contractor working inside a government facility is functionally in the same position as the entity it serves, whether or not its own contract mentions Bill 72 by name. Canada spends approximately <a class="inline-link" href="https://www.procuredata.ca/blog/federal-procurement-services.html" target="_blank" rel="noopener">47% of the $516B annual budget on services ($241B)</a>; if you consider the cleaning budgets attached to these and the small percentage of supplies that are used, the "pennies on the dollar" are easy to slip through.</p>
 
       <h2><span class="num">4.</span>Where to start</h2>
-      <p>Getting a real answer means going where the documentation doesn't. Interviews with contractor staff, a purchasing questionnaire, a site walk-through to see what's actually on the shelf. Every product gets checked against what's known and what still needs to be verified. While the Ontario government has put forward Bill 72 with an expectation that "Buying Canadian" will happen, the definitions were difficult to find. Canadian Made is not a concept, it's a definition, <a class="inline-link" href="https://tcp.mto.gov.on.ca/sites/default/files/2026-04/NSP%20CMOB0013%20-%20Domestic%20Supply%20Chain%20Commitment%20and%20Declaration%20-%20Final%20-%20April%2013%202026.pdf?utm_source=copilot.com" target="_blank" rel="noopener">outlined here</a>. This is about the products that get consumed, not necessarily the vehicle that gets them there.</p>
+      <p>Getting a real answer means going where the documentation doesn't. Interviews with contractor staff, a purchasing questionnaire, a site walk-through to see what's actually on the shelf. Every product gets checked against what's known and what still needs to be verified. While the Ontario government has put forward Bill 72 with an expectation that "Buying Canadian" will happen, the definitions were difficult to find. Canadian Made is not a concept, it's a definition, <a class="inline-link" href="https://tcp.mto.gov.on.ca/sites/default/files/2026-04/NSP%20CMOB0013%20-%20Domestic%20Supply%20Chain%20Commitment%20and%20Declaration%20-%20Final%20-%20April%2013%202026.pdf" target="_blank" rel="noopener">outlined here</a>. This is about the products that get consumed, not necessarily the vehicle that gets them there.</p>
       <p>Once that picture exists, the rest follows: compliant alternatives where they're needed, a clear list of what's blocking any fix that isn't straightforward, and a plan your own team can carry forward.</p>
 
       <div class="close">
@@ -302,7 +306,7 @@
         <p>A 20-minute conversation will tell you whether you're looking at a documented requirement or a structural blind spot, and what to do about either one. <a class="email" href="mailto:sean@1915group.com">sean@1915group.com</a></p>
       </div>
 
-      <footer>1915 Group &nbsp;·&nbsp; Unbiased jansan insights for your business</footer>
+      <footer>1915 Group &nbsp;·&nbsp; Independent advisory for the jan san industry</footer>
     </div>
 
     <div class="margin-col">
